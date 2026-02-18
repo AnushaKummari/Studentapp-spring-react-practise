@@ -1,0 +1,16 @@
+# React
+frontend/inventory-frontend/node_modules/
+frontend/inventory-frontend/build/
+
+
+# Spring Boot
+backend/target/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Env
+.env
